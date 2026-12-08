@@ -1,5 +1,9 @@
 # 206_API_Deployment
 
+# Deploy Vercel
+
+<img width="1913" height="972" alt="Screenshot 2026-12-08 110146" src="https://github.com/user-attachments/assets/9c0c3ea2-13f7-457a-bc88-ed6ed5c348e5" />
+
 # REGISTER
 
 <img width="1917" height="1078" alt="Screenshot 2026-12-08 103227" src="https://github.com/user-attachments/assets/c6693996-3a4c-41d5-bce9-2a1d8df820cd" />
@@ -26,5 +30,5 @@
 
 # GET BY ID
 
-<img width="1917" height="1078" alt="Screenshot 2026-11-24 113139" src="https://github.com/user-attachments/assets/390bb972-76e4-4af9-88b2-46696a1f24c9" />
+<img width="1916" height="1020" alt="image" src="https://github.com/user-attachments/assets/dfe7d970-4ca3-4390-97ca-99669a3d23c8" />
 
