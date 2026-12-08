@@ -2,27 +2,27 @@
 
 # REGISTER
 
-<img width="1917" height="1078" alt="Screenshot 2026-11-24 113053" src="https://github.com/user-attachments/assets/d42708c2-aa3a-4044-abcb-9fe841e59386" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-08 103227" src="https://github.com/user-attachments/assets/c6693996-3a4c-41d5-bce9-2a1d8df820cd" />
 
 # Login
 
-<img width="1917" height="1078" alt="Screenshot 2026-11-24 113509" src="https://github.com/user-attachments/assets/c3645460-215f-43fe-8c2f-d43c16ed2c16" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-08 103245" src="https://github.com/user-attachments/assets/7726791e-6496-4739-b7d0-9c0ea00d5dff" />
 
 # GET
 
-<img width="1917" height="1078" alt="Screenshot 2026-11-24 111721" src="https://github.com/user-attachments/assets/3ae479e9-6f7c-4495-b680-b1245f1a41fc" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-08 103519" src="https://github.com/user-attachments/assets/d4cacdb2-d775-47ad-b940-cdc664440701" />
 
 # POST
 
-<img width="1917" height="1078" alt="Screenshot 2026-11-24 111701" src="https://github.com/user-attachments/assets/ac86b0df-adf1-488b-8ca3-5227d9d25cc9" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-08 103506" src="https://github.com/user-attachments/assets/cdce7580-654b-4bd5-ac4f-227e2e1321c9" />
 
 # PUT
 
-<img width="1917" height="1078" alt="Screenshot 2026-11-24 111948" src="https://github.com/user-attachments/assets/c7b5da62-bb5e-4f79-b74f-672135bf8109" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-08 103758" src="https://github.com/user-attachments/assets/492f925b-f821-409e-b642-7eacf21c2d0a" />
 
 # DELETE
 
-<img width="1917" height="1078" alt="Screenshot 2026-11-24 112018" src="https://github.com/user-attachments/assets/a173c5e5-7e80-4af3-80f0-7a1c4a7a352d" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-08 103806" src="https://github.com/user-attachments/assets/13aff085-6278-4ed0-bdab-8967bf207b21" />
 
 # GET BY ID
 
