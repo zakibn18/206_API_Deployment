@@ -9,7 +9,7 @@ app.use(express.urlencoded({ extended: true }));
 let databaseReady = false;
 let databasePromise = null;
 
-app.use((req, res, next) => {
+app.use(async (req, res, next) => {
   try {
     if (!databaseReady) {
       if (!databasePromise) {
